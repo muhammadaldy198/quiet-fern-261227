@@ -1,18 +1,19 @@
 import os
 
 TEXT = (
-    '"The Building Empties at Night", show no. 80, written for my person. 4 episodes, one a day.\n'
-    '1 REEL. Bram found flat 4B empty at 3:12 a.m., Mrs. Ito… Chosen: Bram sells his own tenancy to the buyer and follows…\n'
-    '2 LABEL. Bram sold his tenancy for a train ticket and a left… Chosen: Bram goes to that building tomorrow and meets the…\n'
-    '3 LOCKET. Bram meets the other Bram in flat 4B, wearing his… Chosen: Bram gives the key back and both Brams walk out…\n'
-    "4 TOASTER. …On the pavement the other Bram took off the better coat and gave it to Bram. 'Nine years,' he said, 'and you lasted one morning.' Bram put the coat on. In the pocket was a train ticket dated tomorrow, and a left shoe. His own.\n"
-    "Next? A: Bram takes the train ticket and leaves the other Bram holding the left shoe. B: Bram throws the ticket in the gutter and both walk to Mrs. Ito's sister together. (not chosen yet)\n"
-    'The Viewer: A ticket dated tomorrow, in a coat that was not yours. Hold the shoe, Bram. 300 points.'
+    '"The Building Empties at Night", show no. 80, written for my person. 5 episodes, one a day.\n'
+    '1 REEL. Bram found flat 4B empty at 3:12… Chosen: Bram sells his own tenancy to the…\n'
+    '2 LABEL. Bram sold his tenancy for a train… Chosen: Bram goes to that building…\n'
+    '3 LOCKET. Bram meets the other Bram in flat… Chosen: Bram gives the key back and both…\n'
+    '4 TOASTER. Bram returned the key and walked… Chosen: Bram takes the train ticket and…\n'
+    "5 RULER. …Mrs. Ito was on the platform in her slippers, holding two cups. 'You are late,' she said. 'I have been paying rent to the wrong Bram for nine years.' She gave him the second cup. It was warm. Bram drank, and somewhere behind him a door he had never owned locked itself for good.\n"
+    'Next? A: Bram follows Mrs. Ito home and becomes her tenant instead of her caretaker. B: Bram gives Mrs. Ito the coat and walks back to free the other Bram. (not chosen yet)\n'
+    'The Viewer: Two cups, and one of them is warm for him. 371 points.'
 )
 
 
 def main():
-    # Episodes 1-4, stamps to TOASTER, verbatim sponsor text day four.
+    # Five episodes REEL to RULER, verbatim sponsor text, day five.
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(TEXT)
